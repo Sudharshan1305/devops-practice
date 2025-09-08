@@ -1,0 +1,6 @@
+git status
+git add <file>
+git commit -m "msg"
+git push origin <branch>
+git checkout main
+git pull origin main
